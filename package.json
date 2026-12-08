@@ -1,9 +1,23 @@
 {
     "name": "luma-store-build-server",
     "version": "1.0.0",
+    "files": [
+        "cli.js",
+        "catalog.js",
+        "repository.js",
+        "fastlane.js"
+    ],
     "type": "module",
     "engines": {
         "node": ">=22"
+    },
+    "bin": {
+        "luma-store": "./cli.js"
+    },
+    "scripts": {
+        "cli": "node cli.js",
+        "build": "node cli.js build",
+        "test": "node --test"
     },
     "allowScripts": {
         "lefthook": true
